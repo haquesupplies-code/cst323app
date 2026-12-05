@@ -19,6 +19,7 @@
             <th>First Name</th>
             <th>Last Name</th>
             <th>Email</th>
+            <th>Created</th>
             <th style="width: 160px;">Actions</th>
         </tr>
         </thead>
@@ -28,6 +29,7 @@
             <td th:text="${student.firstName}"></td>
             <td th:text="${student.lastName}"></td>
             <td th:text="${student.email}"></td>
+            <td th:text="${student.createdAt}"></td>
             <td>
                 <a th:href="@{/students/edit/{id}(id=${student.id})}" class="btn btn-sm btn-warning">Edit</a>
                 <a th:href="@{/students/delete/{id}(id=${student.id})}"
